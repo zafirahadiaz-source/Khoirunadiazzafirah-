@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tentang Khoirun Adiazzafirah, siswa jurusan RPL SMK Krian 1 Sidoarjo, keahlian HTML, CSS, JavaScript, Python, serta tautan profil LinkedIn dan GitHub.">
+    <meta property="og:title" content="Tentang Saya | Portofolio Khoirun Adiazzafirah">
+    <meta property="og:description" content="Profil, pendidikan, keahlian teknis, dan tautan profesional Khoirun Adiazzafirah.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="h1.jpg">
+    <meta property="og:locale" content="id_ID">
+
+    <title>Tentang Saya | Portofolio Khoirun Adiazzafirah</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("portfolio-theme");
+                if (saved === "light" || (!saved && window.matchMedia("(prefers-color-scheme: light)").matches)) {
+                    document.documentElement.setAttribute("data-theme", "light");
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            Port<span>folio</span>
+        </a>
+
+        <nav class="navbar" id="primary-nav" aria-label="Navigasi Utama">
+            <a href="index.html">Beranda</a>
+            <a href="about.html" class="active" aria-current="page">Tentang Saya</a>
+            <a href="projects.html">Proyek</a>
+            <a href="certificates.html">Sertifikat</a>
+            <a href="contact.html">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Aktifkan mode terang" aria-pressed="false" title="Ganti mode terang/gelap">
+                <i class="bx bx-sun" aria-hidden="true"></i>
+            </button>
+
+            <button type="button" class="menu-icon" id="menu-icon" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-nav">
+                <i class="bx bx-menu" aria-hidden="true"></i>
+            </button>
+        </div>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main id="main-content">
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="about page-top" id="about">
+
+            <h1 class="heading">
+                About <span>Me</span>
+            </h1>
+
+            <div class="about-container">
+
+                <div class="about-img">
+                    <img src="h1.jpg" alt="Foto Khoirun Adiazzafirah">
+                </div>
+
+                <div class="about-content">
+
+                    <h2>Frontend Developer Student</h2>
+
+                    <p>
+                        Halo! Saya adalah siswa seseorang yang tertarik
+                        dengan dunia teknologi dan pemrograman.
+                    </p>
+
+                    <p>
+                        Saat ini saya sedang mempelajari HTML,
+                        CSS, dan JavaScript untuk membuat website
+                        yang responsive, modern, dan interaktif.
+                    </p>
+
+                    <div class="info-badges">
+                        <span class="badge"><i class="bx bxs-graduation" aria-hidden="true"></i> SMK Krian 1 Sidoarjo &mdash; X RPL</span>
+                        <span class="badge"><i class="bx bx-code-curly" aria-hidden="true"></i> Pemrograman Perangkat Lunak dan Gim (PPLG)</span>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="contact.html" class="btn">
+                            Contact Me
+                        </a>
+                        <a href="https://www.linkedin.com/in/khoirun-adiazzafirah" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            Profil LinkedIn
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+
+        <section class="skills" id="skills" aria-labelledby="skills-heading">
+
+            <h2 class="heading" id="skills-heading">
+                Keahlian &amp; <span>Kompetensi</span>
+            </h2>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <i class="bx bxl-html5" aria-hidden="true"></i>
+                    <h3>HTML5 Semantik</h3>
+                    <p>Menyusun struktur dokumen web dengan elemen semantik, urutan heading rapi, dan atribut aksesibilitas.</p>
+                </article>
+
+                <article class="skill-card">
+                    <i class="bx bxl-css3" aria-hidden="true"></i>
+                    <h3>CSS3 Responsif</h3>
+                    <p>Mengatur tata letak modern memakai CSS Variables, Flexbox, CSS Grid, dan media query 360px&ndash;1440px.</p>
+                </article>
+
+                <article class="skill-card">
+                    <i class="bx bxl-javascript" aria-hidden="true"></i>
+                    <h3>JavaScript Interaktif</h3>
+                    <p>Membangun interaksi DOM, filter proyek, penyimpanan tema di localStorage, dan validasi formulir.</p>
+                </article>
+
+                <article class="skill-card">
+                    <i class="bx bxl-python" aria-hidden="true"></i>
+                    <h3>Python Dasar</h3>
+                    <p>Memahami dasar logika pemrograman, operator, tipe data, dan alur kontrol sederhana.</p>
+                </article>
+
+                <article class="skill-card">
+                    <i class="bx bxl-git" aria-hidden="true"></i>
+                    <h3>Git &amp; GitHub</h3>
+                    <p>Mengelola riwayat perubahan kode dengan commit berkala serta mempublikasikan halaman statis.</p>
+                </article>
+
+                <article class="skill-card">
+                    <i class="bx bx-group" aria-hidden="true"></i>
+                    <h3>Soft Skill &amp; Kerja Tim</h3>
+                    <p>Mengikuti proyek praktik sekolah, menerima masukan peer review, dan mendokumentasikan hasil kerja.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <p>
+            Copyright &copy; 2026 Khoirun Adiazzafirah. All Rights Reserved.
+        </p>
+
+        <div class="footer-links">
+            <a href="https://github.com/zafirahadiaz-source" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/khoirun-adiazzafirah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="contact.html">Kontak</a>
+        </div>
+
+        <a href="#top" class="footer-icon" aria-label="Kembali ke atas">
+            <i class="bx bx-up-arrow-alt" aria-hidden="true"></i>
+        </a>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
