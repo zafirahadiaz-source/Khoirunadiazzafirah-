@@ -1,10 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Portofolio pribadi Khoirun Adiazzafirah, siswa X RPL SMK Krian 1 Sidoarjo yang berfokus pada pengembangan web dengan HTML semantik, CSS, dan JavaScript.">
+
     <meta property="og:title" content="Beranda | Portofolio Khoirun Adiazzafirah">
     <meta property="og:description" content="Website portofolio pribadi Khoirun Adiazzafirah menampilkan profil, proyek, keahlian, sertifikat online, dan kontak.">
     <meta property="og:type" content="website">
@@ -15,24 +18,36 @@
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
+    <!-- Pengaturan Tema -->
     <script>
         (function () {
             try {
                 var saved = localStorage.getItem("portfolio-theme");
-                if (saved === "light" || (!saved && window.matchMedia("(prefers-color-scheme: light)").matches)) {
+
+                if (
+                    saved === "light" ||
+                    (!saved && window.matchMedia("(prefers-color-scheme: light)").matches)
+                ) {
                     document.documentElement.setAttribute("data-theme", "light");
                 }
             } catch (e) {}
         })();
     </script>
 
-    <!-- Google Fonts (Poppins) -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
 
     <!-- Boxicons -->
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link
+        href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+        rel="stylesheet"
+    >
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
@@ -40,33 +55,92 @@
 
 <body id="top">
 
-    <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
-    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <!-- Tombol Lewati Konten -->
+    <a href="#main-content" class="skip-link">
+        Lewati ke konten utama
+    </a>
+
+    <!-- Indikator Scroll -->
+    <div
+        class="scroll-progress"
+        id="scroll-progress"
+        aria-hidden="true">
+    </div>
 
     <!-- ================= HEADER ================= -->
 
     <header class="header">
 
+        <!-- Logo -->
         <a href="index.html" class="logo">
             Port<span>folio</span>
         </a>
 
-        <nav class="navbar" id="primary-nav" aria-label="Navigasi Utama">
-            <a href="index.html" class="active" aria-current="page">Beranda</a>
-            <a href="about.html">Tentang Saya</a>
-            <a href="projects.html">Proyek</a>
-            <a href="certificates.html">Sertifikat</a>
-            <a href="contact.html">Kontak</a>
+        <!-- Navigasi Utama -->
+        <nav
+            class="navbar"
+            id="primary-nav"
+            aria-label="Navigasi Utama">
+
+            <a
+                href="index.html"
+                class="active"
+                aria-current="page">
+                Beranda
+            </a>
+
+            <a href="about.html">
+                Tentang Saya
+            </a>
+
+            <!-- Terhubung ke project.html -->
+            <a href="project.html">
+                Proyek
+            </a>
+
+            <a href="certificates.html">
+                Sertifikat
+            </a>
+
+            <a href="contact.html">
+                Kontak
+            </a>
+
         </nav>
 
+        <!-- Tombol Tema dan Menu -->
         <div class="header-actions">
-            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Aktifkan mode terang" aria-pressed="false" title="Ganti mode terang/gelap">
-                <i class="bx bx-sun" aria-hidden="true"></i>
+
+            <button
+                type="button"
+                class="theme-toggle"
+                id="theme-toggle"
+                aria-label="Aktifkan mode terang"
+                aria-pressed="false"
+                title="Ganti mode terang/gelap">
+
+                <i
+                    class="bx bx-sun"
+                    aria-hidden="true">
+                </i>
+
             </button>
 
-            <button type="button" class="menu-icon" id="menu-icon" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-nav">
-                <i class="bx bx-menu" aria-hidden="true"></i>
+            <button
+                type="button"
+                class="menu-icon"
+                id="menu-icon"
+                aria-label="Buka menu navigasi"
+                aria-expanded="false"
+                aria-controls="primary-nav">
+
+                <i
+                    class="bx bx-menu"
+                    aria-hidden="true">
+                </i>
+
             </button>
+
         </div>
 
     </header>
@@ -79,14 +153,22 @@
 
         <section class="home" id="home">
 
+            <!-- Konten Beranda -->
             <div class="home-content">
 
-                <p class="hero-greeting">Hello, I'm</p>
+                <p class="hero-greeting">
+                    Hello, I'm
+                </p>
 
-                <h1>Khoirun <span>Adiazzafirah</span></h1>
+                <h1>
+                    Khoirun <span>Adiazzafirah</span>
+                </h1>
 
                 <p class="hero-role">
-                    And I'm a <span id="typing-role">Web Developer Student</span>
+                    And I'm a
+                    <span id="typing-role">
+                        Web Developer Student
+                    </span>
                 </p>
 
                 <p class="hero-desc">
@@ -95,42 +177,82 @@
                     website, dan teknologi.
                 </p>
 
+                <!-- Media Sosial -->
                 <div class="social-media">
 
-                    <a href="https://github.com/zafirahadiaz-source" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub">
-                        <i class="bx bxl-github" aria-hidden="true"></i>
+                    <a
+                        href="https://github.com/zafirahadiaz-source"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Profil GitHub">
+
+                        <i
+                            class="bx bxl-github"
+                            aria-hidden="true">
+                        </i>
+
                     </a>
 
-                    <a href="https://www.linkedin.com/in/khoirun-adiazzafirah" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
-                        <i class="bx bxl-linkedin" aria-hidden="true"></i>
+                    <a
+                        href="https://www.linkedin.com/in/khoirun-adiazzafirah"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Profil LinkedIn">
+
+                        <i
+                            class="bx bxl-linkedin"
+                            aria-hidden="true">
+                        </i>
+
                     </a>
 
-                    <a href="https://www.instagram.com/zafiee_raah?stkn=aDZlYTNwYTF6dTN0" target="_blank" rel="noopener noreferrer" aria-label="Profil Instagram">
-                        <i class="bx bxl-instagram" aria-hidden="true"></i>
+                    <a
+                        href="https://www.instagram.com/zafiee_raah?stkn=aDZlYTNwYTF6dTN0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Profil Instagram">
+
+                        <i
+                            class="bx bxl-instagram"
+                            aria-hidden="true">
+                        </i>
+
                     </a>
 
                 </div>
 
+                <!-- Tombol Beranda -->
                 <div class="hero-cta">
-                    <a href="projects.html" class="btn">
+
+                    <!-- Terhubung ke project.html -->
+                    <a href="project.html" class="btn">
                         View Portfolio
                     </a>
+
                     <a href="about.html" class="btn btn-outline">
                         Tentang Saya
                     </a>
+
                 </div>
 
             </div>
 
+            <!-- Foto Profil -->
             <div class="home-img">
-                <img src="h1.jpg" alt="Foto profil Khoirun Adiazzafirah">
+
+                <img
+                    src="h1.jpg"
+                    alt="Foto profil Khoirun Adiazzafirah">
+
             </div>
 
         </section>
 
         <!-- ================= OVERVIEW ================= -->
 
-        <section class="overview" aria-labelledby="overview-heading">
+        <section
+            class="overview"
+            aria-labelledby="overview-heading">
 
             <h2 class="heading" id="overview-heading">
                 Jelajahi <span>Portofolio</span>
@@ -138,32 +260,117 @@
 
             <div class="overview-grid">
 
+                <!-- Kartu Tentang Saya -->
                 <article class="overview-card">
-                    <i class="bx bx-user" aria-hidden="true"></i>
-                    <h3>Tentang Saya</h3>
-                    <p>Profil siswa X RPL SMK Krian 1 Sidoarjo, minat belajar, dan daftar keahlian web development.</p>
-                    <a href="about.html" class="card-link">Buka halaman <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+
+                    <i
+                        class="bx bx-user"
+                        aria-hidden="true">
+                    </i>
+
+                    <h3>
+                        Tentang Saya
+                    </h3>
+
+                    <p>
+                        Profil siswa X RPL SMK Krian 1 Sidoarjo,
+                        minat belajar, dan daftar keahlian web development.
+                    </p>
+
+                    <a href="about.html" class="card-link">
+                        Buka halaman
+
+                        <i
+                            class="bx bx-right-arrow-alt"
+                            aria-hidden="true">
+                        </i>
+                    </a>
+
                 </article>
 
+                <!-- Kartu Proyek -->
                 <article class="overview-card">
-                    <i class="bx bx-code-alt" aria-hidden="true"></i>
-                    <h3>Proyek</h3>
-                    <p>Galeri 4 proyek dengan filter kategori interaktif mulai dari Python, JavaScript, hingga proyek sekolah.</p>
-                    <a href="projects.html" class="card-link">Lihat proyek <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+
+                    <i
+                        class="bx bx-code-alt"
+                        aria-hidden="true">
+                    </i>
+
+                    <h3>
+                        Proyek
+                    </h3>
+
+                    <p>
+                        Galeri 4 proyek dengan filter kategori interaktif
+                        mulai dari Python, JavaScript, hingga proyek sekolah.
+                    </p>
+
+                    <!-- Terhubung ke project.html -->
+                    <a href="project.html" class="card-link">
+                        Lihat proyek
+
+                        <i
+                            class="bx bx-right-arrow-alt"
+                            aria-hidden="true">
+                        </i>
+                    </a>
+
                 </article>
 
+                <!-- Kartu Sertifikat -->
                 <article class="overview-card">
-                    <i class="bx bx-certification" aria-hidden="true"></i>
-                    <h3>Sertifikat</h3>
-                    <p>Bukti kompetensi sertifikat online terverifikasi dan pencapaian pembelajaran bidang RPL/TI.</p>
-                    <a href="certificates.html" class="card-link">Lihat sertifikat <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+
+                    <i
+                        class="bx bx-certification"
+                        aria-hidden="true">
+                    </i>
+
+                    <h3>
+                        Sertifikat
+                    </h3>
+
+                    <p>
+                        Bukti kompetensi sertifikat online terverifikasi
+                        dan pencapaian pembelajaran bidang RPL/TI.
+                    </p>
+
+                    <a href="certificates.html" class="card-link">
+                        Lihat sertifikat
+
+                        <i
+                            class="bx bx-right-arrow-alt"
+                            aria-hidden="true">
+                        </i>
+                    </a>
+
                 </article>
 
+                <!-- Kartu Kontak -->
                 <article class="overview-card">
-                    <i class="bx bx-envelope" aria-hidden="true"></i>
-                    <h3>Kontak</h3>
-                    <p>Formulir kontak dengan validasi langsung serta tautan profil profesional yang aman.</p>
-                    <a href="contact.html" class="card-link">Hubungi saya <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+
+                    <i
+                        class="bx bx-envelope"
+                        aria-hidden="true">
+                    </i>
+
+                    <h3>
+                        Kontak
+                    </h3>
+
+                    <p>
+                        Formulir kontak dengan validasi langsung
+                        serta tautan profil profesional yang aman.
+                    </p>
+
+                    <a href="contact.html" class="card-link">
+                        Hubungi saya
+
+                        <i
+                            class="bx bx-right-arrow-alt"
+                            aria-hidden="true">
+                        </i>
+                    </a>
+
                 </article>
 
             </div>
@@ -177,17 +384,42 @@
     <footer class="footer">
 
         <p>
-            Copyright &copy; 2026 Khoirun Adiazzafirah. All Rights Reserved.
+            Copyright &copy; 2026 Khoirun Adiazzafirah.
+            All Rights Reserved.
         </p>
 
         <div class="footer-links">
-            <a href="https://github.com/zafirahadiaz-source" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/in/khoirun-adiazzafirah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="contact.html">Kontak</a>
+
+            <a
+                href="https://github.com/zafirahadiaz-source"
+                target="_blank"
+                rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a
+                href="https://www.linkedin.com/in/khoirun-adiazzafirah"
+                target="_blank"
+                rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a href="contact.html">
+                Kontak
+            </a>
+
         </div>
 
-        <a href="#top" class="footer-icon" aria-label="Kembali ke atas">
-            <i class="bx bx-up-arrow-alt" aria-hidden="true"></i>
+        <a
+            href="#top"
+            class="footer-icon"
+            aria-label="Kembali ke atas">
+
+            <i
+                class="bx bx-up-arrow-alt"
+                aria-hidden="true">
+            </i>
+
         </a>
 
     </footer>
@@ -196,5 +428,5 @@
     <script src="script.js"></script>
 
 </body>
-
-</html>
+                </html>
+    
